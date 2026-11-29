@@ -1,19 +1,175 @@
-<h1 align="center">Hi 👋, I'm Pramod Naranapanawa</h1>
-<h3 align="center">Electronics | Computing | Automation | Robotics</h3>
 
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=pramodnx7" alt="pramodnx7" /></a> </p>
+<!-- ================================================= -->
+<!--                 PROFILE HEADER                    -->
+<!-- ================================================= -->
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/pramod-naranpanawa-1394772a4" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="pramod-naranpanawa-1394772a4" height="30" width="40" /></a>
-<a href="https://fb.com/pramod.narnpanwa" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/facebook.svg" alt="pramod.narnpanwa" height="30" width="40" /></a>
+<div align="center">
+
+<img src="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=700&size=34&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=700&lines=PRAMOD+NARANPANAWA;ENGINEERING+THE+FUTURE;BUILDING+INTELLIGENT+SYSTEMS" />
+<h3>Electronics · Computing · AI · Robotics · Automation</h3>
+
+<p>
+  Exploring the intersection of hardware and software<br/>
+  to build intelligent and innovative technological solutions.
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.arduino.cc/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/arduino-1.svg" alt="arduino" width="40" height="40"/> </a> <a href="https://aws.amazon.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="aws" width="40" height="40"/> </a> <a href="https://www.blender.org/" target="_blank" rel="noreferrer"> <img src="https://download.blender.org/branding/community/blender_community_badge_white.svg" alt="blender" width="40" height="40"/> </a> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.docker.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40"/> </a> <a href="https://www.figma.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/> </a> <a href="https://firebase.google.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg" alt="firebase" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.adobe.com/in/products/illustrator.html" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/adobe_illustrator/adobe_illustrator-icon.svg" alt="illustrator" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.microsoft.com/en-us/sql-server" target="_blank" rel="noreferrer"> <img src="https://www.svgrepo.com/show/303229/microsoft-sql-server-logo.svg" alt="mssql" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://nestjs.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nestjs/nestjs-plain.svg" alt="nestjs" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://www.photoshop.com/en" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/photoshop/photoshop-line.svg" alt="photoshop" width="40" height="40"/> </a> <a href="https://www.php.net" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" alt="php" width="40" height="40"/> </a> <a href="https://www.postgresql.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://tailwindcss.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="tailwind" width="40" height="40"/> </a> <a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="typescript" width="40" height="40"/> </a> </p>
+<a href="https://linkedin.com/in/pramod-naranpanawa-1394772a4">
+  <img src="https://img.shields.io/badge/LinkedIn-Connect-0D1117?style=for-the-badge&logo=linkedin&logoColor=38BDF8" />
+</a>
+<a href="https://github.com/pramodnx7">
+  <img src="https://img.shields.io/badge/GitHub-Follow-0D1117?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+<a href="https://fb.com/pramod.narnpanwa">
+  <img src="https://img.shields.io/badge/Facebook-Connect-0D1117?style=for-the-badge&logo=facebook&logoColor=38BDF8" />
+</a>
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=pramodnx7&show_icons=true&locale=en&layout=compact" alt="pramodnx7" /></p>
+</div>
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=pramodnx7&show_icons=true&locale=en" alt="pramodnx7" /></p>
+---
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=pramodnx7&" alt="pramodnx7" /></p>
+<!-- ================================================= -->
+<!--                    ABOUT ME                        -->
+<!-- ================================================= -->
+
+## 01 / About Me
+
+```yaml
+name: Pramod Naranpanawa
+education: Final-Year Applied Science Undergraduate
+university: Wayamba University of Sri Lanka
+
+interests:
+  - Software Development
+  - Artificial Intelligence
+  - Robotics & Automation
+  - Embedded Systems
+  - Internet of Things
+  - Autonomous Systems
+
+mindset: Learn. Experiment. Build. Innovate.
+```
+
+---
+
+<!-- ================================================= -->
+<!--                  CURRENT FOCUS                     -->
+<!-- ================================================= -->
+
+## 02 / Exploring & Building
+
+<table>
+<tr>
+<td width="50%">
+
+<h3>01. Software & AI</h3>
+
+Building software solutions and exploring intelligent applications through programming, AI, and machine learning.
+
+</td>
+<td width="50%">
+
+<h3>02. Robotics & Automation</h3>
+
+Exploring robotics, control systems, embedded technologies, and intelligent automation.
+
+</td>
+</tr>
+<tr>
+<td width="50%">
+
+<h3>03. Embedded Systems</h3>
+
+Working with microcontrollers, electronics, sensors, and IoT technologies.
+
+</td>
+<td width="50%">
+
+<h3>04. Autonomous Systems</h3>
+
+Interested in combining software, electronics, and intelligence to develop autonomous technologies.
+
+</td>
+</tr>
+</table>
+
+---
+
+<!-- ================================================= -->
+<!--                  TECH STACK                        -->
+<!-- ================================================= -->
+
+## 03 / Technology Arsenal
+
+<p align="center">
+  <sub>LANGUAGES & PROGRAMMING</sub>
+</p>
+
+<div align="center">
+  <img src="https://skillicons.dev/icons?i=c,cpp,java,python,js,ts,php,html,css&theme=dark" />
+</div>
+
+<p align="center">
+  <sub>EMBEDDED SYSTEMS & ELECTRONICS</sub>
+</p>
+
+<div align="center">
+  <img src="https://skillicons.dev/icons?i=arduino,raspberrypi,linux&theme=dark" />
+</div>
+
+<p align="center">
+  <sub>FRAMEWORKS & DATABASES</sub>
+</p>
+
+<div align="center">
+  <img src="https://skillicons.dev/icons?i=react,nodejs,nestjs,tailwind,firebase,mongodb,mysql,postgres&theme=dark" />
+</div>
+
+<p align="center">
+  <sub>DEVELOPMENT TOOLS & PLATFORMS</sub>
+</p>
+
+<div align="center">
+  <img src="https://skillicons.dev/icons?i=git,github,docker,vscode,figma,aws,photoshop,blender&theme=dark" />
+</div>
+
+---
+
+<!-- ================================================= -->
+<!--                  GITHUB ANALYTICS                  -->
+<!-- ================================================= -->
+
+## 04 / GitHub Analytics
+
+<div align="center">
+
+<img width="100%" src="https://github-readme-stats.vercel.app/api?username=pramodnx7&show_icons=true&hide_border=true&bg_color=0D1117&title_color=38BDF8&icon_color=38BDF8&text_color=C9D1D9&rank_icon=github" />
+
+<br/><br/>
+
+<img width="80%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=pramodnx7&layout=compact&hide_border=true&bg_color=0D1117&title_color=38BDF8&text_color=C9D1D9" />
+
+<br/><br/>
+
+<img width="100%" src="https://streak-stats.demolab.com?user=pramodnx7&theme=transparent&hide_border=true&background=0D1117&ring=38BDF8&fire=F97316&currStreakLabel=38BDF8&sideLabels=C9D1D9&dates=8B949E" />
+
+</div>
+
+---
+
+<!-- ================================================= -->
+<!--                     FOOTER                         -->
+<!-- ================================================= -->
+
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0D1117&height=2&section=footer" width="100%" />
+
+<h3>BUILDING BEYOND LIMITS.</h3>
+
+<p>
+  <i>Turning curiosity into code, and ideas into innovation.</i>
+</p>
+
+<img src="https://komarev.com/ghpvc/?username=pramodnx7&style=flat-square&color=0284C7&label=PROFILE+VIEWS" />
+
+</div>
